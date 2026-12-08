@@ -18,9 +18,9 @@ A complete, professional restaurant management website — with separate dashboa
 
 ![Customer menu](screenshots/02-customer-menu.svg)
 
-**Dish 3D view** — click any dish and it comes forward large with rising steam.
+**Dish 3D view — Kala Bhuna** — click any dish and it comes forward large with rising steam.
 
-![Dish 3D overlay](screenshots/03-dish-3d-overlay.svg)
+![Kala Bhuna dish 3D overlay](screenshots/03-dish-3d-overlay.svg)
 
 **Owner dashboard** — view-only profit/loss, sales, orders and kitchen stock.
 
@@ -150,6 +150,10 @@ The frontend is a responsive web app. It can be wrapped with **Capacitor** (`npm
 - **No real login/auth** — the role picker is a demo switcher. Add JWT auth before selling to real restaurants.
 - **No real payments** — billing shows cash/card/bKash labels only; no payment gateway is connected.
 - **CCTV is a placeholder** — the section exists in the Admin dashboard; real camera stream URLs must be added later.
+
+## 📄 License
+
+This project is licensed under the [MIT License](LICENSE).
 
 ---
 
