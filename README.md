@@ -4,6 +4,36 @@ A complete, professional restaurant management website — with separate dashboa
 
 **Stack:** Frontend **React + TypeScript (Vite)** • Backend **Node.js + TypeScript (Express)** • Demo data (in-memory store, no database needed to try it)
 
+## 🌐 Live Demo
+
+**[restaurant-management-system-bice-eight.vercel.app](https://restaurant-management-system-bice-eight.vercel.app)** — the frontend is live on Vercel and runs on built-in demo data (the backend is not deployed yet).
+
+## 📸 Screenshots
+
+**Role picker** — choose Admin / Developer, Owner, Employee / Staff or Customer.
+
+![Role picker](screenshots/01-role-picker.svg)
+
+**Customer menu** — premium steaks first, with Deshi, Seafood, Biryani, Chinese, Indian, European and more.
+
+![Customer menu](screenshots/02-customer-menu.svg)
+
+**Dish 3D view** — click any dish and it comes forward large with rising steam.
+
+![Dish 3D overlay](screenshots/03-dish-3d-overlay.svg)
+
+**Owner dashboard** — view-only profit/loss, sales, orders and kitchen stock.
+
+![Owner dashboard](screenshots/04-owner-dashboard.svg)
+
+**Admin / Developer dashboard** — full control of settings, users, menu, staff, resellers and system.
+
+![Admin dashboard](screenshots/05-admin-dashboard.svg)
+
+**Staff dashboard** — live orders moving from new to preparing, ready and served.
+
+![Staff dashboard](screenshots/06-staff-dashboard.svg)
+
 ## ✨ Features
 
 | Who | What they get |
