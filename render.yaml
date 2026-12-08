@@ -1,0 +1,16 @@
+# Render blueprint — deploys the backend as a free web service.
+# Frontend goes on Vercel (root directory: frontend, env: VITE_API_URL=<backend URL>).
+services:
+  - type: web
+    name: restaurant-management-system-backend
+    runtime: node
+    plan: free
+    rootDir: backend
+    buildCommand: npm install && npm run build
+    startCommand: npm start
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_VERSION
+        value: "20"
+      - key: FRONTEND_ORIGINS
+        sync: false
