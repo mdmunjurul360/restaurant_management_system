@@ -155,6 +155,6 @@ The frontend is a responsive web app. It can be wrapped with **Capacitor** (`npm
 
 This project is licensed under the [MIT License](LICENSE).
 
----
+----
 
 Built by [Munjurul](https://munjurul.vercel.app)
